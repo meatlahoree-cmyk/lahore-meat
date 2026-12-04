@@ -1,45 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lahoremeat.com/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image><image:loc>https://lahoremeat.com/og-image.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lahoremeat.com/logo.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://lahoremeat.com/mutton.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image><image:loc>https://lahoremeat.com/mutton-regular.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lahoremeat.com/mutton-minceqeema.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lahoremeat.com/mutton-raan-leg.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lahoremeat.com/mutton-seena-chest.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lahoremeat.com/mutton-neck.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lahoremeat.com/mutton-chaamp-ribs.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lahoremeat.com/mutton-backchopputh.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lahoremeat.com/mutton-dastishoulder.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://lahoremeat.com/beef.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lahoremeat.com/frozen-chicken.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <image:image><image:loc>https://lahoremeat.com/beef-withbone.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lahoremeat.com/beef-boneless.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lahoremeat.com/beef-raanleg.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lahoremeat.com/beef-seenachest.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lahoremeat.com/beef-neck.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://lahoremeat.com/beef-chaampribs.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lahoremeat.com/beef-backchopputh.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lahoremeat.com/beef-dastishoulder.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://lahoremeat.com/aqiqah.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image><image:loc>https://lahoremeat.com/aqiqah-bakra12-14kg.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lahoremeat.com/aqiqah-bakra14-15kg.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lahoremeat.com/aqiqah-bakra15-16kg.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://lahoremeat.com/blog.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://lahoremeat.com/frozen-chicken.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://lahoremeat.com/chicken-bargar-petty.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lahoremeat.com/chicken-nuggets.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://lahoremeat.com/contact.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lahoremeat.com/blog.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>

@@ -9,7 +9,7 @@ const TIKTOK = 'https://www.tiktok.com/@lahoremeat?lang=en';
 const PINTEREST = 'https://www.pinterest.com/meatlahoree/';
 const YOUTUBE = 'https://www.youtube.com/@meatlahore';
 /* Bank details shown to customer after placing an order */
-const BANK = { title: 'Mushtaq And Three Sons', number: '2792423342826', bank: 'UBL Bank' };
+const BANK = { title: 'Lahore Meat', number: '55745003169171', iban: 'PK78ALFH5574005003169171', bank: 'Bank Alfalah' };
 /* Cut options (mutton & beef) */
 const CUTS = [
   ['', 'Regular (koi special cut nahi)'],
@@ -41,8 +41,8 @@ const PRODUCTS = [
   { id: 'm7', cat: 'mutton', name: 'Mutton Back Chop (Puth)', price: 3200, img: 'mutton-backchopputh.jpg' },
   { id: 'm8', cat: 'mutton', name: 'Mutton Dasti (Shoulder)', price: 3200, img: 'mutton-dastishoulder.jpg' },
   // Beef
-  { id: 'b1', cat: 'beef', name: 'Beef With Bone', price: 1500, img: 'beef-withbone.jpg' },
-  { id: 'b2', cat: 'beef', name: 'Beef Boneless', price: 1850, img: 'beef-boneless.jpg' },
+  { id: 'b1', cat: 'beef', name: 'Beef With Bone', price: 1700, img: 'beef-withbone.jpg' },
+  { id: 'b2', cat: 'beef', name: 'Beef Boneless', price: 1900, img: 'beef-boneless.jpg' },
   { id: 'b3', cat: 'beef', name: 'Beef Raan (Leg)', price: 1500, img: 'beef-raanleg.jpg' },
   { id: 'b4', cat: 'beef', name: 'Beef Seena (Chest)', price: 1500, img: 'beef-seenachest.jpg' },
   { id: 'b5', cat: 'beef', name: 'Beef Neck', price: 1500, img: 'beef-neck.jpeg' },
@@ -171,7 +171,7 @@ function orderMessage(o) {
   });
   const t = o.totals;
   msg += `\nSubtotal: ${fmt(t.sub)}\nDelivery: ${t.delivery ? fmt(t.delivery) : 'Free'}\n*Total: ${fmt(t.total)}*\n`;
-  msg += `\n*Payment (Bank Transfer):*\n${BANK.bank}\nAccount Title: ${BANK.title}\nAccount No: ${BANK.number}\n`;
+  msg += `\n*Payment (Bank Transfer):*\n${BANK.bank}\nAccount Title: ${BANK.title}\nAccount No: ${BANK.number}\nIBAN: ${BANK.iban}\n`;
   msg += '\nPayment karne ke baad transaction receipt isi chat mein bhej dunga/dungi.\n\nShukriya!';
   return msg;
 }
@@ -219,7 +219,7 @@ function renderProducts() {
     const list = PRODUCTS.filter(p => p.cat === box.dataset.cat);
     box.innerHTML = list.map(p => `
       <article class="prod" data-id="${p.id}">
-        <img src="${p.img}" alt="${p.name} Lahore – Lahore Meat" loading="lazy">
+        <img src="${p.img}" alt="${p.name} in Lahore – Fresh ${p.cat === 'aqiqah' ? 'Aqiqah Bakra' : p.cat === 'chicken' ? 'Frozen Chicken' : p.cat === 'beef' ? 'Beef' : 'Mutton'} Lahore Meat" loading="lazy">
         <div class="prod-body">
           <h3>${p.name}</h3>
           ${p.note ? `<small>${p.note}</small>` : ''}
@@ -314,6 +314,7 @@ function renderLayout() {
         <h4>🏦 Payment Account Details</h4>
         <div class="bank-row"><span>Account Title</span><b>${BANK.title}</b><button type="button" data-copy="${BANK.title}">Copy</button></div>
         <div class="bank-row"><span>Account Number</span><b class="acc">${BANK.number}</b><button type="button" data-copy="${BANK.number}">Copy</button></div>
+        <div class="bank-row"><span>IBAN</span><b>${BANK.iban}</b><button type="button" data-copy="${BANK.iban}">Copy</button></div>
         <div class="bank-row"><span>Bank</span><b>${BANK.bank}</b><button type="button" data-copy="${BANK.bank}">Copy</button></div>
         <p class="bank-hint">Payment karne ke baad transaction receipt WhatsApp par share karein.</p>
       </div>
